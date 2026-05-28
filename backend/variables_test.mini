@@ -1,0 +1,19 @@
+// Test variables, explicitly typed variables, constants, and scope leakage
+int age = 19;
+float pi = 3.14;
+string name = "John";
+bool gym = true;
+const PI_CONST = 3.14159;
+
+print(age);
+print(pi);
+print(name);
+print(gym);
+print(PI_CONST);
+
+// Scoped block
+{
+  int x = 10;
+  print(x);
+}
+// Printing x outside here would throw a semantic scope error!

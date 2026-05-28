@@ -1,0 +1,12 @@
+// Test constant folding (5 + 5 -> 10) and strength reduction (x * 2 -> x + x)
+int unfoldedVal = 5 + 5;
+print(unfoldedVal);
+
+let x = 10;
+let doubled = x * 2;
+print(doubled);
+
+// Dead Code block
+if (false) {
+  print("This statement should be eliminated from the optimized TAC!");
+}
